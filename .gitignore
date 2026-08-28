@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Next.js Build Output
+.next/
+/out/
+/build/
+/dist/
+
+# Python Cache & Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+backend_debug.log
+startup_error.log
+frontend_startup.log
+
+# Databases & Local Data
+voicebuddy.db
+*.sqlite
+*.sqlite3
+*.db
+
+# Uploaded Media & Files
+uploads/*
+!uploads/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Environment & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# IDE & OS Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
